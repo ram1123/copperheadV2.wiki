@@ -1,5 +1,6 @@
 # From Purdue Side
 
+1. 04 December 2025: VH veto impact and first report on Run-3 + jet veto map checks: https://indico.cern.ch/event/1590754/?showDate=2025-12-04&showSession=45#b-636393-higgs-to-mumu-higgs-t
 1. 25 September 2025: Full run-2 report: https://indico.cern.ch/event/1583928/#b-633230-higgs-to-mumu-higgs-t
 1. 03 July 2025: Jet horn issue with run-2: https://indico.cern.ch/event/1499935/#b-600974-higgs-to-mumu-higgs-t
 1. 5 June 2025: Run-2 VBF status with correctiosn: https://indico.cern.ch/event/1499931/#197-update-from-purdue
