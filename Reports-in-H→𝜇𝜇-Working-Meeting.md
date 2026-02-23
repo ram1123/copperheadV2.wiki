@@ -19,3 +19,5 @@
 1. 30 October 2025: https://indico.cern.ch/event/1590749/?showDate=all&showSession=45
 1. 16 October 2025: [VBF jets by Andrea, Muon corrections, EBE](https://indico.cern.ch/event/1590747/?showDate=2025-10-16&showSession=45)
 1. 25 September 2025: Qianying draft for CMS week report https://indico.cern.ch/event/1583928/?showDate=all&showSession=45
+1. 21 August 2025: https://indico.cern.ch/event/1499943/?showDate=all&showSession=45
+1. 03 July 2025: https://indico.cern.ch/event/1499935/?showDate=all&showSession=45
