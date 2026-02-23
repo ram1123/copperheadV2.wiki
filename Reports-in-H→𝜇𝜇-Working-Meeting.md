@@ -21,3 +21,4 @@
 1. 25 September 2025: Qianying draft for CMS week report https://indico.cern.ch/event/1583928/?showDate=all&showSession=45
 1. 21 August 2025: https://indico.cern.ch/event/1499943/?showDate=all&showSession=45
 1. 03 July 2025: https://indico.cern.ch/event/1499935/?showDate=all&showSession=45
+1. 05 June 2025: https://indico.cern.ch/event/1499931/?showDate=all&showSession=45
