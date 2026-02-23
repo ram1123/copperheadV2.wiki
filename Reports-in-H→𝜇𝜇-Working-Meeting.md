@@ -16,5 +16,6 @@
 1. 08 January 2026: https://indico.cern.ch/event/1629394/?showDate=all&showSession=45
 1. 04 December 2025: https://indico.cern.ch/event/1590754/?showDate=all&showSession=45
 1. 13 November 2025: Different DNN network for VBF by Francesco https://indico.cern.ch/event/1590751/?showDate=all&showSession=45
+1. 30 October 2025: https://indico.cern.ch/event/1590749/?showDate=all&showSession=45
 1. 16 October 2025: [VBF jets by Andrea, Muon corrections, EBE](https://indico.cern.ch/event/1590747/?showDate=2025-10-16&showSession=45)
-1. 25 September 2025: https://indico.cern.ch/event/1583928
+1. 25 September 2025: Qianying draft for CMS week report https://indico.cern.ch/event/1583928/?showDate=all&showSession=45
