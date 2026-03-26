@@ -1,5 +1,6 @@
 # From Purdue Side
 
+1. 12 March 2026: https://indico.cern.ch/event/1629403/?showDate=all&showSession=45
 1. 05 February 2026: Jet Horns (run-3) https://indico.cern.ch/event/1629398/?showDate=all&showSession=45
 1. 04 December 2025: VH veto impact and first report on Run-3 + jet veto map checks: https://indico.cern.ch/event/1590754/?showDate=2025-12-04&showSession=45#b-636393-higgs-to-mumu-higgs-t
 1. 25 September 2025: Full run-2 report: https://indico.cern.ch/event/1583928/#b-633230-higgs-to-mumu-higgs-t
@@ -10,6 +11,8 @@
 
 # All Meetings
 
+1. 26 March 2026: high pT muons, VH update and MiNNLO https://indico.cern.ch/event/1629405/?showDate=2026-03-26&showSession=45
+1. 12 March 2026: DYTurbo/FEWZ, VBF jets pisa https://indico.cern.ch/event/1629403/?showDate=all&showSession=45
 1. 19 February 2026: (Report from all group before reporting to Higgs group) https://indico.cern.ch/event/1629400/?showDate=2026-02-19&showSession=45#b-651177-higgs-to-mumu-higgs-t
 1. 05 February 2026: https://indico.cern.ch/event/1629398/?showDate=all&showSession=45
 1. 22 January 2026: (Check TAMU slides for EBE backup) https://indico.cern.ch/event/1629396/?showDate=all&showSession=45
