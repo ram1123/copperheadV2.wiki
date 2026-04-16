@@ -1,5 +1,9 @@
 # CMS Official recommendations:
 
+## LUMI
+
+- Run-2 recommendation: https://twiki.cern.ch/twiki/bin/viewauth/CMS/LumiRecommendationsRun2#Luminosity_for_pp_13_TeV_data_20
+
 ## GEN
 
 - https://twiki.cern.ch/twiki/bin/viewauth/CMS/MATRIXCrossSectionsat13p6TeV
