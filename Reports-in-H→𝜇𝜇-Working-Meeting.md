@@ -1,6 +1,6 @@
 # From Purdue Side
 
-
+1. 03 June 2026: PySR and DNN for pileup jets: https://indico.cern.ch/event/1663944/?showDate=all&showSession=45
 1. 21 May 2026: https://indico.cern.ch/event/1663942/#172-ml-techniques-used-by-the
 1. 30 April 2026: https://indico.cern.ch/event/1663939/#188-run-3-status-purdue
 1. 12 March 2026: https://indico.cern.ch/event/1629403/?showDate=all&showSession=45
@@ -14,6 +14,7 @@
 
 # All Meetings
 
+1. 03 June 2026: https://indico.cern.ch/event/1663944/?showDate=all&showSession=45
 1. 21 May 2026: **ML review in Hmumu** https://indico.cern.ch/event/1663942/?showDate=all&showSession=45
 1. 07 May 2026: https://indico.cern.ch/event/1663940/?showDate=all&showSession=45
 1. 30 April 2026: **Review before HLepRare meeting report** https://indico.cern.ch/event/1663939/?showDate=all&showSession=45
