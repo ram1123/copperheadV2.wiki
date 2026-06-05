@@ -24,3 +24,7 @@
 ## JETs
 
 - TWIKI: https://twiki.cern.ch/twiki/bin/view/CMS/JetMET
+
+### Relevant cms-talk thread
+
+- June 05, 2026: New JER smearing inputs available for 2024 and 2025 - https://cms-talk.web.cern.ch/t/new-jer-smearing-inputs-available-for-2024-and-2025/145723
