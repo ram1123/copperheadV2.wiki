@@ -24,6 +24,8 @@
 ## JETs
 
 - TWIKI: https://twiki.cern.ch/twiki/bin/view/CMS/JetMET
+- b-tag SFs (18 June 2026): https://cms-talk.web.cern.ch/t/preliminary-ak4-b-tagging-scale-factors-for-run-3-2025-and-run-2-nanoaodv15-for-fixed-working-points/146127?u=rasharma
+
 
 ### Relevant cms-talk thread
 
