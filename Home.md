@@ -27,6 +27,12 @@
 - b-tag SFs (18 June 2026): https://cms-talk.web.cern.ch/t/preliminary-ak4-b-tagging-scale-factors-for-run-3-2025-and-run-2-nanoaodv15-for-fixed-working-points/146127?u=rasharma
 
 
+## MET
+
+- MET correction: https://twiki.cern.ch/twiki/bin/view/CMS/MissingETRun2Corrections
+   - Latest doc: https://cms-jerc.web.cern.ch/Type1MET/
+- MET phi modulation: https://twiki.cern.ch/twiki/bin/view/CMS/MissingETRun2Corrections#xy_Shift_Correction_MET_phi_modu
+
 ### Relevant cms-talk thread
 
 - June 05, 2026: New JER smearing inputs available for 2024 and 2025 - https://cms-talk.web.cern.ch/t/new-jer-smearing-inputs-available-for-2024-and-2025/145723
