@@ -8,7 +8,7 @@
 ## LUMI
 
 - Run-2 recommendation: https://twiki.cern.ch/twiki/bin/viewauth/CMS/LumiRecommendationsRun2#Luminosity_for_pp_13_TeV_data_20
-- Certified lumi: https://twiki.cern.ch/twiki/bin/viewauth/CMS/PdmVRun3Analysis#Year_2025
+- Certified lumi and golden json file: https://twiki.cern.ch/twiki/bin/viewauth/CMS/PdmVRun3Analysis#Year_2025
 
 ## GEN
 
