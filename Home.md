@@ -38,3 +38,4 @@
 ### Relevant cms-talk thread
 
 - June 05, 2026: New JER smearing inputs available for 2024 and 2025 - https://cms-talk.web.cern.ch/t/new-jer-smearing-inputs-available-for-2024-and-2025/145723
+- Neutrino Gun Sample (list of available root files): https://cms-talk.web.cern.ch/t/cannot-access-dataset-neutrino-e-10-gun/125112/8
