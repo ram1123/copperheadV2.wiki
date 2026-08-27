@@ -31,6 +31,8 @@ DAS: https://cmsweb.cern.ch/das/
 - b-tag SFs (18 June 2026): https://cms-talk.web.cern.ch/t/preliminary-ak4-b-tagging-scale-factors-for-run-3-2025-and-run-2-nanoaodv15-for-fixed-working-points/146127?u=rasharma
 - New JERC recommendation: https://cms-talk.web.cern.ch/t/new-jerc-recommendations-for-2024-2025-and-2026-analyses/146894
 
+<img width="1381" height="1035" alt="Screenshot 2026-08-27 at 15 02 55" src="https://github.com/user-attachments/assets/9a0c6b96-069d-4b6a-9477-48e9d71bc936" />
+
 
 ## MET
 
