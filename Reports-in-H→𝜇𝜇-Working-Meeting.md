@@ -3,7 +3,7 @@
 1. 08 October 2026: Full Run-3 results with systematics, also compared PU-DNN and baseline; https://indico.cern.ch/event/1724004/#b-686757-higgs-to-mumu-higgs-t
 1. 03 June 2026: PySR and DNN for pileup jets: https://indico.cern.ch/event/1663944/?showDate=all&showSession=45
 1. 21 May 2026: https://indico.cern.ch/event/1663942/#172-ml-techniques-used-by-the
-1. 30 April 2026: https://indico.cern.ch/event/1663939/#188-run-3-status-purdue
+1. 30 April 2026: ggH + VBF results (2022-2024): https://indico.cern.ch/event/1663939/#188-run-3-status-purdue
 1. 12 March 2026: https://indico.cern.ch/event/1629403/?showDate=all&showSession=45
 1. 05 February 2026: Jet Horns (run-3) https://indico.cern.ch/event/1629398/?showDate=all&showSession=45
 1. 04 December 2025: VH veto impact and first report on Run-3 + jet veto map checks: https://indico.cern.ch/event/1590754/?showDate=2025-12-04&showSession=45#b-636393-higgs-to-mumu-higgs-t
