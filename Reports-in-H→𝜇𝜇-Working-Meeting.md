@@ -16,9 +16,11 @@
 # All Meetings
 
 1. 22 October 2026: https://indico.cern.ch/event/1724006/?showDate=2026-10-22&showSession=45
+1. 15 October 2026: https://indico.cern.ch/event/1724005/#b-686782-higgs-to-mumu-higgs-t
 1. 08 October 2026: https://indico.cern.ch/event/1724004/#b-686757-higgs-to-mumu-higgs-t
 1. 24 Sep 2026: https://indico.cern.ch/event/1724002/#b-686707-higgs-to-mumu-higgs-t
 1. 17 Sep 2026: https://indico.cern.ch/event/1728397/#b-688854-higgs-to-mumu-higgs-t
+1. 03 Sep 2026: https://indico.cern.ch/event/1723997/#b-686632-higgs-to-mumu-higgs-t
 1. 23 July 2026: https://indico.cern.ch/event/1677270/#b-668015-higgs-to-mumu-higgs-t
 2. 16 July 2026: https://indico.cern.ch/event/1677269/#b-667991-higgs-to-mumu-higgs-t
 1. 09 July 2026: https://indico.cern.ch/event/1677268/#b-667967-higgs-to-mumu-higgs-t
