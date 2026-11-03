@@ -1,3 +1,7 @@
+# Reports in Higgs meeting
+
+1. 03 Nov 2026: Issues and observations with Run 3 data - https://indico.cern.ch/event/1728611/#43-issues-and-observations-wit
+
 # Reports in HLepRare meeting
 
 1. 28 October 2026: https://indico.cern.ch/event/1728602/#b-688931-higgs-to-leptons-and
