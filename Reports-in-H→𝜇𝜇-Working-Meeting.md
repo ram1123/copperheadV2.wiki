@@ -1,5 +1,6 @@
 # From Purdue Side
 
+1. 05 Nov 2026: https://indico.cern.ch/event/1724008/?showDate=2026-11-05&showSession=45
 1. 08 October 2026: Full Run-3 results with systematics, also compared PU-DNN and baseline; https://indico.cern.ch/event/1724004/#b-686757-higgs-to-mumu-higgs-t
 1. 03 June 2026: PySR and DNN for pileup jets: https://indico.cern.ch/event/1663944/?showDate=all&showSession=45
 1. 21 May 2026: https://indico.cern.ch/event/1663942/#172-ml-techniques-used-by-the
@@ -15,6 +16,7 @@
 
 # All Meetings
 
+1. 05 Nov 2026: https://indico.cern.ch/event/1724008/?showDate=2026-11-05&showSession=45
 1. 22 October 2026: https://indico.cern.ch/event/1724006/?showDate=2026-10-22&showSession=45
 1. 15 October 2026: https://indico.cern.ch/event/1724005/#b-686782-higgs-to-mumu-higgs-t
 1. 08 October 2026: https://indico.cern.ch/event/1724004/#b-686757-higgs-to-mumu-higgs-t
