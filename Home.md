@@ -5,6 +5,7 @@
 
 # L2/L3 group webpages
 
+- HIG Twiki: https://twiki.cern.ch/twiki/bin/view/CMS/HiggsWG
 - Higgs MC: https://cms-hig-mc.docs.cern.ch/higmc-group-structure/
 
 # CMS Official recommendations:
