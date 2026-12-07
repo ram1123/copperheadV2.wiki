@@ -1,3 +1,7 @@
+# Publication
+
+1. CMS HIG-19-006: https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-19-006/
+
 # Important links
 
 - Datacard repository: https://gitlab.cern.ch/cms-analysis/hig/HIG-19-006/datacards
