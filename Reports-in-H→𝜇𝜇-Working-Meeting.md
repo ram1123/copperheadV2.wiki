@@ -20,7 +20,8 @@
 
 1. 03 Dec 2026: https://indico.cern.ch/event/1724012/?showDate=2026-12-03&showSession=45
 1. 25 Nov 2026: (First transformer results) https://indico.cern.ch/event/1724011/?showDate=2026-11-25&showSession=45
-1. 19 Nov 2027: https://indico.cern.ch/event/1724010/?showDate=2026-11-19&showSession=45
+1. 19 Nov 2026: https://indico.cern.ch/event/1724010/?showDate=2026-11-19&showSession=45
+1. 12 Nov 2026: https://indico.cern.ch/event/1724009/?showDate=2026-11-12&showSession=45
 1. 05 Nov 2026: https://indico.cern.ch/event/1724008/?showDate=2026-11-05&showSession=45
 1. 29 October 2026: https://indico.cern.ch/event/1724007/#b-686832-higgs-to-mumu-virtual
 1. 22 October 2026: https://indico.cern.ch/event/1724006/?showDate=2026-10-22&showSession=45
